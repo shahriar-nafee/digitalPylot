@@ -28,11 +28,6 @@ DigitalPylot is a responsive vehicle sales dashboard built with React, Vite, Tai
 - World Atlas
 - ESLint
 
-## Requirements
-
-- Node.js 18 or newer
-- npm
-
 ## Getting Started
 
 ### Prerequisites

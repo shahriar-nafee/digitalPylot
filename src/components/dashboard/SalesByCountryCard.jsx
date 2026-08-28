@@ -5,10 +5,6 @@ import worldTopoJson from "world-atlas/countries-110m.json";
 import { ChevronDown, ChevronUp, TrendingUp } from "lucide-react";
 import { Panel, PanelHeader } from "@/components/ui/panel";
 
-// ComposableMap renders into this fixed coordinate space (it then scales
-// responsively via CSS). We reuse the *same* projection instance to compute
-// each clicked country's centroid in pixel space, so the tooltip lines up
-// with the map regardless of the rendered (CSS) size.
 const MAP_WIDTH = 800;
 const MAP_HEIGHT = 480;
 const projection = geoEqualEarth()
