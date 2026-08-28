@@ -12,25 +12,9 @@ import { Panel, PanelHeader } from "@/components/ui/panel";
 const MAP_WIDTH = 800;
 const MAP_HEIGHT = 480;
 const projection = geoEqualEarth()
-  .scale(125)
+  .scale(145)
   .translate([MAP_WIDTH / 2, MAP_HEIGHT / 2]);
 
-/**
- * Interactive "Sales by Countries" world map.
- *
- * Only countries present in `countries` are clickable/highlighted (navy).
- * Every other country renders as inert gray. Clicking an active country
- * turns it orange and shows a tooltip with its name + sales.
- *
- * @param {Array<{ id: string, name: string, sales: number }>} countries
- *   `id` must be the country's ISO 3166-1 numeric code as a string
- *   (e.g. "840" = United States, "076" = Brazil). This is the id format
- *   used by the world-atlas topojson this component renders.
- * @param {string} period - label shown in the period dropdown button
- * @param {number} [weeklyChangePercent] - optional footer stat
- * @param {string} [defaultSelectedId] - ISO numeric id to pre-select
- * @param {(country: object) => void} [onCountrySelect] - fires on click
- */
 export default function SalesByCountryCard({
   countries = [],
   period = "This Week",
